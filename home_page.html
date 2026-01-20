@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Management System</title>
+    <style type="text/css" media="screen" >
+        * {
+            margin: 0;
+            padding: 0;
+            transition: 0.5s;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+        .container-fluid {
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(to left,rgba(0, 0, 0, 0.5)50%, rgba(0, 0, 0, 0.5)50%), url('logo.jpg')center/cover no-repeat;
+        }
+        .container {
+            width: 1200px;
+            height: 80px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            color: #fff;
+           cursor: pointer;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        nav ul li {
+            margin-right: 30px;
+            color: #fff;
+            cursor: pointer;
+            font-weight: 400px;
+            font-size: 15px;
+        }
+        .active{
+            color: #058283;
+        }
+        nav ul li:hover {
+            color: #058283;
+        }
+        .btn {
+            width: 120px;
+            height: 45px;
+            background: #058283;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+        .btn:hover{
+            background: white;
+            color: #058283;
+        }
+        .content{
+            width: 1200px;
+            height: 100vh;
+            margin: auto;
+        }
+        .content h3{
+            color: #058283;
+            padding-top: 100px;
+            font-weight: 400px;
+            font-family: Arial, sans-serif;
+        }
+        .content h1{
+            color: #fff;
+            font-size: 80px;
+            line-height: 75px;
+            margin-top: 20px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .content p{
+            color: white;;
+            font-size: 16px;
+            line-height: 30px;
+            margin-top: 30px;
+            letter-spacing: 1px;
+        }
+        .content .btn{
+            margin-top: 20px;
+            width: 150px;
+            height: 50px;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+        .content .btn2{
+            background: transparent;
+            border: 1px solid #058283;
+            border-radius: 8px;
+            color: white;
+            margin-left: 10px;
+
+        }
+        .content .btn2:hover{
+            background: #058283;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="container">
+            <h2 class="logo">Transport Management System</h2>
+            <nav>
+                <ul>
+                    <li class="active">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="active">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="active">
+                        <a class="nav-link" href="#">Service</a>
+                    </li>
+                    <li class="active">
+                        <a class="nav-link" href="#">Blog</a>
+                    </li>
+                    <li class="active">
+                        <a class="nav-link" href="#">Privacy</a>
+                    </li>
+                    <li class="active">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="active">
+                        <a class="nav-link" href="#">
+                        <button class="btn">Get In Touch</button></a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="content">
+            <h3>
+                TRANSPORT SERVICES
+            </h3>
+            <h1>TANISHA <br>ENTERPRISESE </h1>
+            <p>
+                We provide reliable and efficient transport services to meet 
+                your needs. <br>Our fleet of vehicles and experienced drivers ensure
+                timely deliveries and <br>safe journeys.
+            </p>
+            <button class="btn">Learn More</button>
+            <button class="btn">Privacy</button>
+
+        </div>
+    </div>
+</body>
+</html>.
